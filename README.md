@@ -2,7 +2,7 @@
 
 A project for generating tailored, one-page CVs with [Claude Code](https://claude.com/claude-code). You give Claude a job description, and it writes a CV for it using only the facts in your profile.
 
-**All the code and Markdown files in this repository, including this README, were written by Claude.**
+**I planned the workflow and structured `CLAUDE.md`. Claude wrote the code and the Markdown files, including this README.**
 
 ## How it works
 
