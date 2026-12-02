@@ -1,6 +1,18 @@
 # cv-builder
 
-Build a one-page CV (`.docx` and PDF) from a JSON file, in a fixed house style.
+A project for generating tailored, one-page CVs with [Claude Code](https://claude.com/claude-code). You give Claude a job description, and it writes a CV for it using only the facts in your profile.
+
+**All the code and Markdown files in this repository, including this README, were written by Claude.**
+
+## How it works
+
+1. Keep the facts about yourself in `master-profile.md`.
+2. Open the folder in Claude Code and give it a job description (text, file or URL).
+3. Claude lists the key requirements and how your profile matches them.
+4. It writes `applications/<name>/cv.json`, builds the `.docx` and PDF, and checks that the CV fits on one page.
+5. It reports what it emphasized, what it left out and where there are gaps.
+
+The rules Claude follows, such as never inventing facts, are in [`CLAUDE.md`](CLAUDE.md). Cover letters are written only on request.
 
 ![Example CV](docs/example.png)
 
@@ -10,7 +22,9 @@ Build a one-page CV (`.docx` and PDF) from a JSON file, in a fixed house style.
 - LibreOffice (`soffice` on your `PATH`) for the PDF export
 - Optional fonts: Playfair Display and Open Sans
 
-## Usage
+## Building a CV by hand
+
+The build script also works without Claude.
 
 ```sh
 python3 -m venv .venv
@@ -35,4 +49,4 @@ This writes `cv.docx` and `cv.pdf` next to the JSON file.
 | `template/STYLE.md` | Layout and writing rules |
 | `CLAUDE.md` | Instructions for tailoring CVs with Claude Code |
 
-The Claude Code workflow also expects a `master-profile.md` holding the facts about you. It and `applications/` are gitignored, so personal data stays local.
+`master-profile.md` is not included: create your own. It and `applications/` are gitignored, so personal data stays local.
