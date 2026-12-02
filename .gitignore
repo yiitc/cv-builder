@@ -2,3 +2,9 @@
 source/
 .DS_Store
 .Rhistory
+
+# personal data: never commit
+master-profile.md
+applications/
+*.docx
+!template/base.docx
