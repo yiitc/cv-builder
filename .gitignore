@@ -8,3 +8,5 @@ master-profile.md
 applications/
 *.docx
 !template/base.docx
+*.pdf
+!template/cv.example.pdf

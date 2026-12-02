@@ -19,7 +19,7 @@ Writing rules:
 - Dates: "Sep 2023 – Expected 2028", "Jun 2026 – Present", single month for short stints ("Jul 2026").
 - Skills labels: Programming, Technical, Languages. Edit them to fit the job.
 - Interests is its own last section: one plain line, comma-separated, 3-5 items from master-profile.md. Keep it short; pick the ones that fit the job or show character. Never invent interests.
-- Grades: GPA goes after the degree in the italic subtitle ("B.Sc. in Chemical Engineering | GPA 3.xx / 4.00"). Relevant coursework is one bullet under the university entry, e.g. "Relevant coursework: Thermodynamics (AA), Mass Transfer (BA)". See the Grades rules in CLAUDE.md.
+- Grades: GPA goes after the degree in the italic subtitle ("B.Sc. in Your Major | GPA 3.xx / 4.00"). Relevant coursework is one bullet under the university entry, e.g. "Relevant coursework: Course A (AA), Course B (BA)". See the Grades rules in CLAUDE.md.
 - Plain text only: no tables, columns, icons, photos or colors (keeps it readable by application systems).
 
 JSON block types (see cv.example.json):
